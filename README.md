@@ -2,6 +2,6 @@
 
 Sandbox repository for dsh-superagent.
 
-## Abaut
+## About
 
 This repository exists to test the dsh-superagent prototype.
